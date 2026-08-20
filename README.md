@@ -13,8 +13,9 @@ environments at Amazon. PhD research on formal verification and evaluation of AI
 systems. Most of the projects here use classical deep learning on problems drawn from
 quantum computing: the domain is quantum, the method is not, and none of it runs on a
 quantum computer — see [the write-ups](https://bauxitiego.github.io) for why that's
-deliberate. One exception, on purpose: a causal-inference project on real ad-exposure
-data, the actual discipline behind my day job.
+deliberate. Two exceptions, on purpose: a causal-inference project on real ad-exposure
+data, the actual discipline behind my day job, and an MLOps drift-monitoring pipeline on
+real streaming market data.
 
 ### Projects
 
@@ -23,6 +24,7 @@ data, the actual discipline behind my day job.
 | **[qec-neural-decoder](https://github.com/Bauxitiego/qec-neural-decoder)** | When a learned decoder beats minimum-weight perfect matching, and when it doesn't. Four architectures now, including a smaller-scale attempt at DeepMind's AlphaQubit — wins once on real hardware, loses everywhere else. Models and dataset on [Hugging Face](https://huggingface.co/Bauxitiego/surface-code-neural-decoder). |
 | **[neural-mis](https://github.com/Bauxitiego/neural-mis)** | A GCN vs. classical greedy on QOBLIB's Maximum Independent Set benchmark, wins concentrated exactly where greedy was weakest, one family it loses badly and stays that way after two documented fix attempts. |
 | **[uplift-modeling](https://github.com/Bauxitiego/uplift-modeling)** | Heterogeneous treatment effect estimation on 14M rows of real randomized ad data. Meta-learners lose to a naive baseline; a causal forest doesn't. Model and a synthetic ground-truth benchmark on [Hugging Face](https://huggingface.co/Bauxitiego/uplift-modeling). |
+| **[drift-monitor](https://github.com/Bauxitiego/drift-monitor)** | Production-style drift detection and auto-retrain pipeline on real streaming market data. A model that's never retrained beats both a periodic and a drift-triggered retraining strategy — the mechanism traces to regime reversion, not to retraining being pointless. |
 | **[toolbudget](https://github.com/Bauxitiego/toolbudget)** | Cost-aware benchmark for tool-using agents: what the answer cost, not just whether it was right. |
 
 ### Book
