@@ -1,5 +1,5 @@
 <h1 align="center">Diego F. Martínez-Valencia</h1>
-<p align="center">Classical deep learning applied to quantum computing problems</p>
+<p align="center">Classical deep learning on quantum computing problems, and causal inference on real ad data</p>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/diego-valencia9808"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -10,16 +10,19 @@
 
 Six years building and shipping production ML and agentic systems inside enterprise
 environments at Amazon. PhD research on formal verification and evaluation of AI
-systems. The projects here use classical deep learning on problems drawn from quantum
-computing: the domain is quantum, the method is not, and none of it runs on a quantum
-computer — see [the write-ups](https://bauxitiego.github.io) for why that's deliberate.
+systems. Most of the projects here use classical deep learning on problems drawn from
+quantum computing: the domain is quantum, the method is not, and none of it runs on a
+quantum computer — see [the write-ups](https://bauxitiego.github.io) for why that's
+deliberate. One exception, on purpose: a causal-inference project on real ad-exposure
+data, the actual discipline behind my day job.
 
 ### Projects
 
 | | |
 |---|---|
-| **[qec-neural-decoder](https://github.com/Bauxitiego/qec-neural-decoder)** | When a learned decoder beats minimum-weight perfect matching, and when it doesn't. Models and dataset on [Hugging Face](https://huggingface.co/Bauxitiego/surface-code-neural-decoder). |
+| **[qec-neural-decoder](https://github.com/Bauxitiego/qec-neural-decoder)** | When a learned decoder beats minimum-weight perfect matching, and when it doesn't. Four architectures now, including a smaller-scale attempt at DeepMind's AlphaQubit — wins once on real hardware, loses everywhere else. Models and dataset on [Hugging Face](https://huggingface.co/Bauxitiego/surface-code-neural-decoder). |
 | **[neural-mis](https://github.com/Bauxitiego/neural-mis)** | A GCN vs. classical greedy on QOBLIB's Maximum Independent Set benchmark, wins concentrated exactly where greedy was weakest, one family it loses badly and stays that way after two documented fix attempts. |
+| **[uplift-modeling](https://github.com/Bauxitiego/uplift-modeling)** | Heterogeneous treatment effect estimation on 14M rows of real randomized ad data. Meta-learners lose to a naive baseline; a causal forest doesn't. Model and a synthetic ground-truth benchmark on [Hugging Face](https://huggingface.co/Bauxitiego/uplift-modeling). |
 | **[toolbudget](https://github.com/Bauxitiego/toolbudget)** | Cost-aware benchmark for tool-using agents: what the answer cost, not just whether it was right. |
 
 ### Book
@@ -32,6 +35,7 @@ the data layer that training, retrieval, and evaluation actually depend on. Self
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
