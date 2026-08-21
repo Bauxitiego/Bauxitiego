@@ -33,7 +33,8 @@ real streaming market data.
 Gathering side project separate from the quantum-computing focus above. A card-aware
 model predicts a real MTGO Standard decklist's tournament performance better than its
 archetype label alone, on 13,036 real decklists joined to real outcomes. A small effect
-that held up under two separate checks.
+that held up under two separate checks. Dataset on
+[Hugging Face](https://huggingface.co/datasets/Bauxitiego/mtg-deck-matchup).
 
 ### Book
 
