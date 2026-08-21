@@ -29,11 +29,11 @@ real streaming market data.
 
 ### Also
 
-**[mtg-deck-matchup](https://github.com/Bauxitiego/mtg-deck-matchup)** — outside the
-quantum-computing focus above. A card-aware model predicts a real MTGO Standard decklist's
-tournament performance better than its archetype label alone, on 13,036 real decklists
-joined to real outcomes — a small effect, confirmed two separate ways rather than reported
-on one number.
+**[mtg-deck-matchup](https://github.com/Bauxitiego/mtg-deck-matchup)**, a Magic: The
+Gathering side project separate from the quantum-computing focus above. A card-aware
+model predicts a real MTGO Standard decklist's tournament performance better than its
+archetype label alone, on 13,036 real decklists joined to real outcomes. A small effect
+that held up under two separate checks.
 
 ### Book
 
