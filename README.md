@@ -27,6 +27,14 @@ real streaming market data.
 | **[drift-monitor](https://github.com/Bauxitiego/drift-monitor)** | Production-style drift detection and auto-retrain pipeline on real streaming market data. A model that's never retrained beats both a periodic and a drift-triggered retraining strategy — the mechanism traces to regime reversion, not to retraining being pointless. |
 | **[toolbudget](https://github.com/Bauxitiego/toolbudget)** | Cost-aware benchmark for tool-using agents: what the answer cost, not just whether it was right. |
 
+### Also
+
+**[mtg-deck-matchup](https://github.com/Bauxitiego/mtg-deck-matchup)** — outside the
+quantum-computing focus above. A card-aware model predicts a real MTGO Standard decklist's
+tournament performance better than its archetype label alone, on 13,036 real decklists
+joined to real outcomes — a small effect, confirmed two separate ways rather than reported
+on one number.
+
 ### Book
 
 **[Data Infrastructure for AI Systems](https://www.amazon.com/dp/B0HDSHZZ62)** — building
